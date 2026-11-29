@@ -5,7 +5,7 @@
 <hr />
 
 - Reach me at **syedabdullah535@gmail.com**
-- Mostly Active on X @047_abdul
+- Mostly Active on X(Twitter) @047_abdul
 
 <hr />
 
