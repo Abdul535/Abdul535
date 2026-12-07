@@ -47,8 +47,6 @@
 
 </td><td valign="top" width="33%">
 
-
-
 ### Backend  
 <div align="center">  
 <a href="https://www.javascript.com/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/javascript-original.svg" alt="JavaScript" height="50" /></a>  
@@ -72,8 +70,6 @@
 </div>
 
 </td><td valign="top" width="33%">
-
-
 
 ### DevOps  
 <div align="center">  
@@ -113,8 +109,6 @@
 
 <li> <a href="https://learn.mongodb.com/c/Wi85TsHkTMiRAtvenI7elA
 "alt="<b>Data Modeling for MongoDB </b>"> <b>MongoDB Data Modeling</b> </a>
-
-
     
 </ul>
 
@@ -123,7 +117,6 @@
 <h3 align="left">🔥   My Stats :</h3>
 
 ###
-
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=abdul535&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
 </div>
