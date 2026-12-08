@@ -1,7 +1,6 @@
 <h1 align="center">Hi, I'm Abdullah</h1>
 <h3 align="center">A full stack + AI Developer from Hyderabad, India.</h3>
 
-
 <hr />
 
 - Reach me at **syedabdullah535@gmail.com**
