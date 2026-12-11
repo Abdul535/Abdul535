@@ -91,7 +91,6 @@
 </td></tr></table>  
 
 <br/>  
-
 <hr />
 
 <h2 align="left">Certification</h2>
@@ -110,7 +109,6 @@
 "alt="<b>Data Modeling for MongoDB </b>"> <b>MongoDB Data Modeling</b> </a>
     
 </ul>
-
 <hr />
 
 <h3 align="left">🔥  My Stats:</h3>
